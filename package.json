@@ -1,0 +1,27 @@
+{
+  "name": "hosted-numbers-workflow",
+  "version": "1.0.0",
+  "description": "Twilio Serverless workflow for managing hosted phone numbers",
+  "main": "index.js",
+  "scripts": {
+    "start": "twilio-run",
+    "deploy": "twilio-run deploy",
+    "test": "jest"
+  },
+  "keywords": [
+    "twilio",
+    "serverless",
+    "hosted-numbers"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "twilio": "^4.0.0"
+  },
+  "devDependencies": {
+    "twilio-run": "^3.5.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

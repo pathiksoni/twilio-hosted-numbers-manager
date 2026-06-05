@@ -1,0 +1,20 @@
+{
+  "targetSubaccountSid": null,
+  "messagingConfig": {
+    "smsUrl": null,
+    "smsMethod": "POST",
+    "smsFallbackUrl": null,
+    "smsFallbackMethod": "POST",
+    "statusCallback": null,
+    "statusCallbackMethod": "POST"
+  },
+  "webhookConfig": {
+    "statusCallbackUrl": null,
+    "statusCallbackMethod": "POST"
+  },
+  "enableAutoMigration": true,
+  "enableAutoConfiguration": true,
+  "pollingInterval": 30000,
+  "maxPollingAttempts": 100,
+  "useWebhooks": true
+}
